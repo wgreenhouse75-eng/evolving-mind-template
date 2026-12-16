@@ -2,7 +2,7 @@
 
 **Evolving Mind is your life’s operating system. It helps you build an AI operating system aligned with your greater purpose.**
 
-For you, it connects what matters most with what’s happening now, what you choose to do next and what you learn along the way. For your AI, it turns that purpose and context into practical instructions: what to prioritise, which tasks it can help with, where it needs your judgement and how to check the result. As your circumstances and understanding change, you can update both.
+It is designed to help you get better at life in every context, from how you manage your time to how you work with others. In each situation, it connects what matters most with what’s happening now, what you choose to do next and what you learn along the way. For your AI, it turns that purpose and context into practical instructions: what to prioritise, which tasks it can help with, where it needs your judgement and how to check the result. As your circumstances and understanding change, you can update both.
 
 The same idea applies to an organisation: use its agreed purpose to guide how people and AI work together, one task at a time.
 
