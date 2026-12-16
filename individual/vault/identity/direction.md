@@ -1,10 +1,21 @@
-# Personal direction
+# Personal direction: map your core values
 
-- Who and how do I want to be at my next greatest expression?
-- What would I notice, feel or do differently?
-- Which beliefs, capacities and choices would help?
-- What quality of experience do I want to develop along the way?
-- What support and communication style work for me?
-- What may my AI read, remember or share? What stays private?
+Start with how you want to **be**, then choose what you want to **do** and **have** in service of it.
 
-Review in your own words. Bring only the chosen intention or relevant preferences into the Active Mind or an AI brief.
+1. **Look back from later in life.** Imagine yourself at the end of a long life. What ways of being and kinds of experience would you have wanted more of? Write broad qualities, such as adventure or connection, rather than possessions or milestones. If you think of a specific goal first, ask what quality it would bring to your life.
+2. **Choose and rank your values.** In Will Greenhouse’s method, put peace, love and joy in your top three, in the order that feels right to you. Elicit at least three more. Compare two at a time: if they pulled in different directions, which would matter more, and why?
+3. **Describe how you’ll recognise each value.** What would you see, hear or feel in an ordinary situation when you’re living it? How often, and how strongly, are you experiencing it now? Write your own criteria rather than letting an AI score how you feel.
+4. **Use the map to express your greater purpose.** Ask, “Who and how do I want to become?” Write one sentence about the kind of life you want to develop. Choose what to do or have only where it helps you live those values along the way.
+5. **Try one thing and review it.** Carry your chosen purpose and one next step into [Active Mind](../ACTIVE-MIND.md). Use [Core wisdom](../wisdombase/core-wisdom.md) to guide the choice, then review what happened and refine your direction as needed.
+
+| Rank | Core value | How I recognise it in daily life | One way to live it now |
+| --- | --- | --- | --- |
+| | | | |
+
+**My greater purpose:** I want to become someone who … so that …
+
+**What support and communication style work for me?**
+
+**What may my AI use, and what stays private?** Share only the direction or preferences needed for a task. Keep personal reflection private by default.
+
+Adapted from Will Greenhouse’s [How to Self-Actualize](https://www.changeondemand.co.uk/how-to-self-actualize/).
