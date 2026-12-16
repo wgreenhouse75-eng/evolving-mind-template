@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.2 | Fix the core-values order
+
+- Clarified that Joy, Love and Peace always come first, in that order. Individual values follow them.
+
 ## 0.2.1 | Purpose and self-actualisation
 
 - Expanded the purpose statement and described how feedback keeps purpose, context and ways of working current.
