@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.0 | Deployable Second Brain vaults
+
+- Added standalone Obsidian-ready vaults for Individual and Organisation use, with Active Mind, Wisdom Base, capture and review workflows.
+- Documented the original SimpleBrain and Dan Martell inspirations and Will Greenhouse’s purpose-led evolution of the structure.
+- Added scoped context routing, an AI operating brief, worked examples and updated portable prompts.
+
 ## 0.1.1 | Clarify the purpose
 
 - Defined Evolving Mind as a life operating system that helps shape how your AI works in alignment with your greater purpose, and made its scope explicit: helping you get better at life in every context.

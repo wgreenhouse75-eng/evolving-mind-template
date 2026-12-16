@@ -1,10 +1,16 @@
 # Individual edition
 
-## Deploy in five minutes
 
-1. Open the [copy-and-paste prompt](PROMPT.txt). Copy the whole text into your AI's project or custom instructions. Use a project for this one purpose if your AI supports it. Otherwise paste into the first message of a fresh chat.
-2. Tell it one outcome that matters and one thing that makes progress difficult. You can use: “I want to ___. Right now ___. I have ___ minutes.”
-3. Copy [Active Mind](ACTIVE-MIND.md) to a private notes folder or document. Obsidian is an option; any Markdown editor or private notes app works. Let the AI help fill it in. If it cannot save files, have it print the updated text for you to save.
+## Set up your Second Brain
+
+1. [Download the repository ZIP](https://github.com/wgreenhouse75-eng/evolving-mind-template/archive/refs/heads/main.zip) and extract it. Copy `individual/vault` to a private location and rename your working folder if useful. Keep the public download clean.
+2. In Obsidian, open your private folder as a vault, or open its Markdown files in your editor. Begin with [START-HERE](vault/START-HERE.md), then [Active Mind](vault/ACTIVE-MIND.md).
+3. Copy the [AI prompt](vault/PROMPT.txt) into project or user instructions, or paste it into a fresh chat. Give it access only to the files it needs. If it has no file tools, paste the relevant notes and save its suggested updates yourself.
+
+## First session
+
+1. Tell your AI one outcome that matters and one thing that makes progress difficult. You can use: “I want to ___. Right now ___. I have ___ minutes.”
+2. Use the [Active Mind](vault/ACTIVE-MIND.md) in your private working copy.
 
 ## Use it
 
