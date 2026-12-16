@@ -7,6 +7,8 @@
 2. In Obsidian, open your private folder as a vault, or open its Markdown files in your editor. Begin with [START-HERE](vault/START-HERE.md), then [Active Mind](vault/ACTIVE-MIND.md).
 3. Copy the [AI prompt](vault/PROMPT.txt) into project or user instructions, or paste it into a fresh chat. Give it access only to the files it needs. If it has no file tools, paste the relevant notes and save its suggested updates yourself.
 
+If you want to define your greater purpose first, read [What is self-actualisation?](../SELF-ACTUALISATION.md) and use the [core-values exercise](vault/identity/direction.md).
+
 ## First session
 
 1. Tell your AI one outcome that matters and one thing that makes progress difficult. You can use: “I want to ___. Right now ___. I have ___ minutes.”

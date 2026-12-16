@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1 | Purpose and self-actualisation
+
+- Expanded the purpose statement and described how feedback keeps purpose, context and ways of working current.
+- Added a self-actualisation guide and a core-values exercise for defining your greater purpose.
+- Renamed the download section and clarified how to adapt the Obsidian vault to other systems.
+
 ## 0.2.0 | Deployable Second Brain vaults
 
 - Added standalone Obsidian-ready vaults for Individual and Organisation use, with Active Mind, Wisdom Base, capture and review workflows.
