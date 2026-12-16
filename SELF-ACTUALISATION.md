@@ -1,5 +1,7 @@
 # What is self-actualisation?
 
+▶ [**Watch the self-actualisation explainer** (2:42)](https://cdn.jsdelivr.net/gh/wgreenhouse75-eng/evolving-mind-template@bddcd9d310e47083631cb661f13b4d3407b89183/self-actualisation.mp4) · [Read the transcript](https://github.com/wgreenhouse75-eng/evolving-mind-template/blob/bddcd9d310e47083631cb661f13b4d3407b89183/self-actualisation-transcript.md)
+
 In Will Greenhouse’s framework, self-actualisation is the deliberate practice of becoming more able to live in line with your highest desires and intentions. The aim is excellence in living: more happiness, love and fulfilment as you go through life, as well as in what you achieve. Will’s framework puts the core values in a fixed order: **1. Joy, 2. Love, 3. Peace.** He sees that order as reflecting our innate desires for happiness, love and fulfilment. Any additional core values are chosen and ranked after those three. That is what evolution means in this context: growing in the quality of your lived experience over time.
 
 ## The core process: develop excellence in life

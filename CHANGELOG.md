@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.3 | Explainer videos
+
+- Added public captioned videos and transcripts to the self-actualisation guide and the Individual core-values exercise.
+
 ## 0.2.2 | Fix the core-values order
 
 - Clarified that Joy, Love and Peace always come first, in that order. Individual values follow them.

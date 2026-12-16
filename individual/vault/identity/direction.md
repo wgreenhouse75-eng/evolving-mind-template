@@ -1,5 +1,7 @@
 # Personal direction: map your core values
 
+▶ [**Watch the core-values walkthrough** (2:33)](https://cdn.jsdelivr.net/gh/wgreenhouse75-eng/evolving-mind-template@bddcd9d310e47083631cb661f13b4d3407b89183/core-values-exercise.mp4) · [Read the transcript](https://github.com/wgreenhouse75-eng/evolving-mind-template/blob/bddcd9d310e47083631cb661f13b4d3407b89183/core-values-exercise-transcript.md)
+
 Start with how you want to **be**, then choose what you want to **do** and **have** in service of it.
 
 1. **Look back from later in life.** Imagine yourself at the end of a long life. What ways of being and kinds of experience would you have wanted more of? Write broad qualities, such as adventure or connection, rather than possessions or milestones. If you think of a specific goal first, ask what quality it would bring to your life.
