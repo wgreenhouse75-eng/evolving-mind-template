@@ -10,7 +10,9 @@ The same concept applies to an organisation: use its agreed purpose to guide how
 
 ## The foundation: self-actualisation
 
-Evolving Mind is built around Will Greenhouse’s work on self-actualisation: developing excellence in life so that it becomes happier, more loving and more fulfilling. In this context, evolution means growing in happiness over the course of your life, including how you experience the journey.
+In [The Structure of Change](https://www.youtube.com/watch?v=8BcmrJ4Oudw&t=370s), Will Greenhouse describes Self-Actualisation as “the process of creating and realising your highest desires and intentions continuously.” In each moment, consider who and how you are being as you pursue what you desire. His Natural Compass is happiness through Joy, Love and fulfilment through Peace.
+
+[Read the lexicon](LEXICON.md) · [Review the two proposed explainer scripts](EXPLAINERS.md)
 
 To get the most out of Evolving Mind, start with [What is self-actualisation?](SELF-ACTUALISATION.md). It explains the core process, the Tools of Creation, the four guiding principles and how wisdom informs a choice. To develop your ultimate purpose, start by [mapping your core values](individual/vault/identity/direction.md), based on Will’s article [How to Self-Actualize](https://www.changeondemand.co.uk/how-to-self-actualize/).
 
@@ -26,6 +28,8 @@ To get the most out of Evolving Mind, start with [What is self-actualisation?](S
 [SimpleBrain](https://github.com/BuildGreatProducts/SimpleBrain) informed the capture, curation and archive structure. [Dan Martell’s AI Second Brain video](https://www.youtube.com/watch?v=b4d32pBa3UY) was a starting point for how AI can work from structured context and repeatable methods. This is an independently written adaptation. No upstream files, transcript, private notes or client data are bundled.
 
 Will Greenhouse added a purpose and a way to judge what is worth keeping. **Wisdom is knowledge applied.** The Wisdom Base holds principles and methods; the Active Mind shows what is happening and what deserves action now. Use the two together: capture → clarify and connect → choose → apply → observe → refine. Use actual results to decide which knowledge helps, in which contexts, and what should change.
+
+**Excellence** is the quality of being outstanding, superior, or exceptionally good. What do you want to excel at, and how will you recognise it?
 
 Every task serves an immediate purpose and a wider one. Start from **Purpose**, **Contextual Status** and **Tasks**. Use Thoughts, Communications and Actions with Awareness, Honesty, Responsibility and Practicality. Ask what would make the outcome outstanding in this situation, then test the result against the purpose. Start small without lowering the quality standard.
 
