@@ -7,3 +7,7 @@
 5. To upgrade a deployed copy, back it up, compare versions and copy the changed instructions or blank forms you want. Keep live records, permissions and local overrides. Try the same pilot again before replacing a shared prompt.
 
 A licence is a separate decision for the maintainer. Do not assume public visibility grants permission to redistribute, resell or relicense the material.
+
+## Checking terminology
+
+Review [the definitions](LEXICON.md) against the linked original material and any later clarification from Will. Keep the root lexicon and both vault copies identical. Review both prompts, Core wisdom notes, guides and [explainer scripts](EXPLAINERS.md) together. Distinguish exact quotation, interpretation and worked example. When a definition changes, retain the earlier source and explain which wording is current. Check the actual film before describing a revised script as its transcript.

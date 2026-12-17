@@ -1,26 +1,42 @@
-# Personal direction: map your core values
+# Map your Core Values
+
+**“Who and how do you want to be as your highest and best self?”** [Will Greenhouse, Life’s Natural Compass, 24:07](https://www.youtube.com/watch?v=cHRrmYzFMCE&t=1447s)
+
+In Will’s framework, Core Values are the primary perspectives by which you conduct your life. Each corresponds to a set of feelings. Those feelings are how you recognise that a value is being met.
+
+## 1. Elicit your values
+
+Imagine looking back at the end of your life. What would you have wanted to experience more of? If you write “travel the world”, ask what you would experience through travelling. Adventure? Freedom? A feeling of closeness with someone? Write your own answers. Keep asking until you have at least three further qualities that matter across different situations.
+
+## 2. Put them in order
+
+Begin with **1. Joy, 2. Love, 3. Peace**. Will describes these as happiness through Joy, Love and fulfilment through Peace. Compare your remaining values in pairs. If you could fulfil only one of the two in a particular situation, which would you choose? Repeat until you can place them from fourth onwards.
+
+## 3. Define your sensory criteria
+
+Recall a specific occasion when a value was fulfilled. What did you see, hear and feel? Which combination of feelings told you it was there? Try expressing the value as an “I am …” statement. Notice how it feels to say it. Use your own experience to refine the words.
+
+| Rank | Value | What would I see or hear? | What would I feel? | How long and how intensely? |
+| --- | --- | --- | --- | --- |
+| 1 | Joy | | | |
+| 2 | Love | | | |
+| 3 | Peace | | | |
+| 4 | | | | |
+| 5 | | | | |
+| 6 | | | | |
+
+For example, if I choose Adventure, I might see a path I have never taken, hear an unfamiliar sound and feel a mixture of curiosity and excitement. I might travel hundreds of miles without that feeling, or experience it ten minutes from home. Your criteria may differ.
+
+## 4. Create an opportunity today
+
+Complete these sentences. “I choose to be … . One way I can express that today is … . I will recognise it when … .” Consider the Joy, Love and Peace involved for yourself and those affected. Which belief supports this choice? What feeling would help you act?
+
+Take one choice into [Active Mind](../ACTIVE-MIND.md). Use [Core wisdom](../wisdombase/core-wisdom.md) to examine it. Afterwards record what happened, how long you experienced the feelings and their intensity in your own terms. Compare with what you intended. What could you change tomorrow?
+
+Keep this personal. An AI can organise your observations. You decide what you felt and what to share.
+
+## Sources and earlier film
+
+Adapted from Will’s [How to Self-Actualize](https://www.changeondemand.co.uk/how-to-self-actualize/) and *The Tao of Self-Actualization*, pp. 37–40. The earlier article allowed the first three to be reordered. Will’s current guidance fixes their order as shown above.
 
 ▶ [**Watch the core-values walkthrough** (2:33)](https://cdn.jsdelivr.net/gh/wgreenhouse75-eng/evolving-mind-template@bddcd9d310e47083631cb661f13b4d3407b89183/core-values-exercise.mp4) · [Read the transcript](https://github.com/wgreenhouse75-eng/evolving-mind-template/blob/bddcd9d310e47083631cb661f13b4d3407b89183/core-values-exercise-transcript.md)
-
-Start with how you want to **be**, then choose what you want to **do** and **have** in service of it.
-
-1. **Look back from later in life.** Imagine yourself at the end of a long life. What ways of being and kinds of experience would you have wanted more of? Write broad qualities, such as adventure or connection, rather than possessions or milestones. If you think of a specific goal first, ask what quality it would bring to your life.
-2. **Choose and rank your values.** In Will Greenhouse’s current framework, the first three are fixed: **1. Joy, 2. Love, 3. Peace.** This order reflects how he understands our innate desires. Identify at least three more values of your own and rank them from fourth place onwards. Compare those additional values two at a time: if they pulled in different directions, which would matter more, and why?
-3. **Describe how you’ll recognise each value.** What would you see, hear or feel in an ordinary situation when you’re living it? How often, and how strongly, are you experiencing it now? Write your own criteria rather than letting an AI score how you feel.
-4. **Use the map to express your greater purpose.** Ask, “Who and how do I want to become?” Write one sentence about the kind of life you want to develop. Choose what to do or have only where it helps you live those values along the way.
-5. **Try one thing and review it.** Carry your chosen purpose and one next step into [Active Mind](../ACTIVE-MIND.md). Use [Core wisdom](../wisdombase/core-wisdom.md) to guide the choice, then review what happened and refine your direction as needed.
-
-| Rank | Core value | How I recognise it in daily life | One way to live it now |
-| --- | --- | --- | --- |
-| 1 | Joy | | |
-| 2 | Love | | |
-| 3 | Peace | | |
-| 4+ | Your additional values | | |
-
-**My greater purpose:** I want to become someone who … so that …
-
-**What support and communication style work for me?**
-
-**What may my AI use, and what stays private?** Share only the direction or preferences needed for a task. Keep personal reflection private by default.
-
-The exercise draws on Will Greenhouse’s [How to Self-Actualize](https://www.changeondemand.co.uk/how-to-self-actualize/). His current fixed order supersedes the article’s earlier guidance that the first three could be rearranged.

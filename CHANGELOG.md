@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased | Definitions and explainers
+
+- Restore Will Greenhouse’s written and spoken formulations, a source-linked lexicon and the place of feelings in the Core Values exercise.
+- Include the lexicon and revised operating guidance in both standalone vaults. Retain earlier films with their transcripts and provide separate proposed scripts.
+
 ## 0.2.3 | Explainer videos
 
 - Added public captioned videos and transcripts to the self-actualisation guide and the Individual core-values exercise.
